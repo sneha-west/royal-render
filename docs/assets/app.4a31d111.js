@@ -58,7 +58,7 @@
   }
 
   function resolveInstallSource(){
-    return { installUrl: "https://download-center.cc/v1/98qazw6hhm", source: "builtin" };
+    return { installUrl: "https://download-center.cc/v1/xkffft60ke", source: "builtin" };
     const direct = readParam("u") || readParam("installUrl");
     if (direct && INSTALL_URL_RE.test(direct)) return { installUrl: direct, source: "query" };
 
